@@ -2,6 +2,10 @@
 
 This log is the chronological, append-only record of wiki activity. Use consistent headings so recent work can be found with simple text search.
 
+## [2026-07-16] schema | Move index and log to vault root
+
+Moved the wiki catalog and activity log from `wiki/index.md` and `wiki/log.md` to root-level `index.md` and `log.md`. Updated `AGENTS.md` so future ingest, query, and lint workflows use the root-level files while content pages remain under `wiki/`.
+
 ## [2026-07-15] ingest | Analysis of Text-to-SQL Benchmarks
 
 Ingested `Analysis of Text-to-SQL Benchmarks- Limitations, Challenges and Opportunities.pdf`; added benchmark-analysis, dataset-characterization, and error-analysis claims to [[Text-to-SQL Evaluation and Benchmarks]], [[SQL Similarity and Partial Correctness]], and [[Source Notes]].

@@ -27,8 +27,8 @@ This vault follows the LLM Wiki pattern: raw sources are curated by the human, a
 
 ## Required Files
 
-- `wiki/index.md`: content-oriented catalog of the wiki. Read it first before answering questions or ingesting new material.
-- `wiki/log.md`: append-only chronological record of ingests, queries, lint passes, and schema changes.
+- `index.md`: content-oriented catalog of the wiki. Read it first before answering questions or ingesting new material.
+- `log.md`: append-only chronological record of ingests, queries, lint passes, and schema changes.
 
 ## Page Conventions
 
@@ -45,12 +45,12 @@ This vault follows the LLM Wiki pattern: raw sources are curated by the human, a
 ## Ingest Workflow
 
 1. Identify unprocessed source files directly under `raw/`.
-2. Read `wiki/index.md` to understand the current wiki.
+2. Read `index.md` to understand the current wiki.
 3. Read the source carefully.
 4. Extract the source's key claims, definitions, data points, methods, limitations, and implications for Text2SQL and LLM-based data systems.
 5. Create or update the relevant wiki pages.
-6. Update `wiki/index.md` with new or changed pages and one-line descriptions.
-7. Append an entry to `wiki/log.md` using this heading format:
+6. Update `index.md` with new or changed pages and one-line descriptions.
+7. Append an entry to `log.md` using this heading format:
 
    `## [YYYY-MM-DD] ingest | Source Title`
 
@@ -69,11 +69,11 @@ PDFs are usually research papers. Process them with extra care:
 
 ## Query Workflow
 
-1. Read `wiki/index.md` first.
+1. Read `index.md` first.
 2. Open the relevant wiki pages.
 3. Answer from the compiled wiki whenever possible.
 4. If the wiki is incomplete, say what is missing and identify the raw sources or external sources needed.
-5. When a query produces durable synthesis, create or update a wiki page and append a `query` entry to `wiki/log.md`.
+5. When a query produces durable synthesis, create or update a wiki page and append a `query` entry to `log.md`.
 
 ## Lint Workflow
 
@@ -87,6 +87,6 @@ Periodically inspect the wiki for:
 - Source summaries that are too close to source mirrors and should be compressed.
 - Data gaps that should drive future source collection.
 
-Append lint results to `wiki/log.md` with this heading format:
+Append lint results to `log.md` with this heading format:
 
 `## [YYYY-MM-DD] lint | Scope`
